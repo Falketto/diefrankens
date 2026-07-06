@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# A global ~/.gitignore_global rule ignores any "assets/" directory;
+# this project's assets are actual source files, not build output.
+!src/assets/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
